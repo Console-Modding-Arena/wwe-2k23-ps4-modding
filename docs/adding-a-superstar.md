@@ -29,7 +29,16 @@ While your CAK replaces it, the original showcase videos won't play. Keep a copy
 | **SDB editor** from **Meta** | Renaming the placeholder names (strings). Older CakeTools builds shipped their own SDB editor; use the Meta one. |
 | [Character Placeholder mod](https://smacktalks.org/forums/topic/81195-character-placeholder-mod-for-wwe2k23-version-28-for-patch-update-120/) by BlindedByTheGrace | 80 unlocked unused slots, with placeholder names and renders already set up |
 
-**Placeholder mod version:** v2.8 is made for update **1.20**. Its v2.6 notes say v2.6 is compatible with **1.16**. Match the version to your update (see [Recommended version](../README.md#recommended-version)).
+### Which placeholder mod version
+
+Match the mod to your game update. Both come from the same [Smacktalks thread](https://smacktalks.org/forums/topic/81195-character-placeholder-mod-for-wwe2k23-version-28-for-patch-update-120/), which the author retitles for each new version, so older links may only be in its replies.
+
+| Version | Game update | Use it when |
+|---------|-------------|-------------|
+| **v2.6** | **1.16** | You follow this guide's recommendation (1.16 or lower). 80 character slots. |
+| **v2.8** | **1.20** | You are on 1.20. Adds the slots for content from updates 1.18 and 1.19. |
+
+On 1.16, avoid the slots v2.8 adds for later updates: the models are not in your game. These are the 1.18 MyFaction slots (547 Randy Orton, 548 Booker T, 549 Stunning Steve Austin, plus extra attires for 105, 358 and 612) and the 1.19 MyFaction slots (1058 Lily, 658 Scott Steiner, 651 Alexa Bliss Dark, 655 Bad Bunny 23, 964 attire 3).
 
 ## 1. Set up the mods folder with the placeholder mod
 

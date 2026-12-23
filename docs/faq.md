@@ -45,7 +45,7 @@ POFO files made before update **1.12** use the old layout and are no longer vali
 
 ## Which placeholder mod version do I need?
 
-v2.8 is for update 1.20. The v2.6 notes say it is compatible with 1.16. Match it to your update. See [Tools](adding-a-superstar.md#tools).
+**v2.6 for update 1.16**, **v2.8 for update 1.20**. See [Which placeholder mod version](adding-a-superstar.md#which-placeholder-mod-version).
 
 ## The render doesn't show
 
