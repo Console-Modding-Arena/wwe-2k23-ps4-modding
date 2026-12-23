@@ -1,3 +1,8 @@
+---
+title: POFO
+nav_order: 3
+---
+
 # 2. POFO (wrestler info)
 
 [Home](../README.md) · [Setup](01-setup.md) · **POFO** · [Movesets](03-movesets.md) · [FAQ](04-faq.md)

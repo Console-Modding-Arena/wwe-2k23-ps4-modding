@@ -1,3 +1,8 @@
+---
+title: Setup
+nav_order: 2
+---
+
 # 1. Setup
 
 [Home](../README.md) · **Setup** · [POFO](02-pofo.md) · [Movesets](03-movesets.md) · [FAQ](04-faq.md)

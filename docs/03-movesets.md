@@ -1,3 +1,8 @@
+---
+title: Movesets
+nav_order: 4
+---
+
 # 3. Movesets
 
 [Home](../README.md) · [Setup](01-setup.md) · [POFO](02-pofo.md) · **Movesets** · [FAQ](04-faq.md)

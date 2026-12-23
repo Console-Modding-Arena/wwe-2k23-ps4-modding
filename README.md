@@ -1,3 +1,9 @@
+---
+title: Home
+nav_order: 1
+permalink: /
+---
+
 # WWE 2K23 PS4 Modding Wiki
 
 **Add superstars to WWE 2K23 on a jailbroken PS4 by poking POFO (wrestler info) and moveset data into game memory.**

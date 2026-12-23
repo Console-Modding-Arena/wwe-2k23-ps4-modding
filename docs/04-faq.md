@@ -1,3 +1,8 @@
+---
+title: FAQ
+nav_order: 5
+---
+
 # 4. FAQ and troubleshooting
 
 [Home](../README.md) · [Setup](01-setup.md) · [POFO](02-pofo.md) · [Movesets](03-movesets.md) · **FAQ**

@@ -1,0 +1,19 @@
+title: WWE 2K23 PS4 Modding Wiki
+description: POFO and moveset injection for WWE 2K23 on PS4, by Preston176
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+color_scheme: dark
+search_enabled: true
+aux_links:
+  "GitHub":
+    - "https://github.com/Console-Modding-Arena/wwe-2k23-ps4-modding"
+  "Discord":
+    - "https://discord.gg/UhgCaxv9ZY"
+aux_links_new_tab: true
+gh_edit_link: true
+gh_edit_repository: "https://github.com/Console-Modding-Arena/wwe-2k23-ps4-modding"
+gh_edit_branch: main
+gh_edit_view_mode: edit
+exclude:
+  - "*.todo"
