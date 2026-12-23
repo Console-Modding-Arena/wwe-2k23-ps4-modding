@@ -1,0 +1,46 @@
+# WWE 2K23 PS4 Modding Wiki
+
+**Add superstars to WWE 2K23 on a jailbroken PS4 by poking POFO (wrestler info) and moveset data into game memory.**
+
+This wiki is the maintained home of the tutorial I (Preston176) published on PSXHax:
+[WWE 2K23 PS4 POFO and MOVESET Tutorial by Preston176](https://www.psxhax.com/threads/wwe-2k23-ps4-pofo-and-moveset-tutorial-by-preston176.15777/) (June 6, 2023).
+Video version: *WWE 2K23 PS4 MODDING | ADDING SUPERSTARS+POFO & MOVESET* on [YouTube](https://www.youtube.com/watch?v=xrsLWV4TWwY).
+
+Part of [Console Modding Arena](https://github.com/Console-Modding-Arena). Questions and testing on [Discord](https://discord.gg/UhgCaxv9ZY).
+
+## Known working version
+
+| Game | Update | Firmware | Status |
+|------|--------|----------|--------|
+| WWE 2K23 (PS4) | **1.16** | 5.05 to 9.00 (GoldHEN) | Confirmed working by the author |
+
+The addresses in this wiki were taken on update **1.16**. On any other update they may point to the wrong data. If yours is not 1.16, see the [FAQ](docs/04-faq.md#my-game-is-not-on-update-116).
+
+## Pages
+
+1. [Setup](docs/01-setup.md): what you need, and how to attach to the game
+2. [POFO](docs/02-pofo.md): the wrestler info table, its address, and the file layout
+3. [Movesets](docs/03-movesets.md): per-slot moveset addresses and how to poke them
+4. [FAQ and troubleshooting](docs/04-faq.md)
+
+## Quick reference
+
+| Data | Address | Length |
+|------|---------|--------|
+| POFO | `0x11BA600000` | `0x400000` |
+| Moveset, wrestler ID 479 | `0x4908C88` and `0x4CC9850` | `0x15E8` each |
+| Moveset, wrestler ID 480 | `0x490A270` and `0x4CCAE38` | `0x15E8` each |
+
+## Ground rules
+
+- **Your PS4, your games.** For games you own on a PS4 you own. No piracy: do not ask for or share game files.
+- **Offline only.**
+- **Back up first.** Dump a region before you poke it, so you can restore it.
+
+## Credits
+
+- **Tony Blair** and **Lammergeyer**: addresses and lengths
+- **Mike PWM** and the **Preset Project**
+- **Haruto** (Haruto#3944): 2K23 wrestler and slot ID list
+- **tekken57**: the [WWE 2K19 PS4 Mod Ports and Modding Tutorial](https://www.psxhax.com/threads/wwe-2k19-ps4-mod-ports-and-modding-tutorial-by-tekken57.8221/) this method follows
+- **PSXHax** for featuring the tutorial
