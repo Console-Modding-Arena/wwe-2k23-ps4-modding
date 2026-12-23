@@ -5,14 +5,14 @@ nav_order: 2
 
 # Setup
 
-[Home](../README.md) · **Setup** · [Add a superstar](adding-a-superstar.md) · [Install on PS4](installing-mods.md) · [POFO](pofo.md) · [Movesets](movesets.md) · [FAQ](faq.md)
+[Home](../README.md) · **Setup** · [Add a superstar](adding-a-superstar.md) · [Install on PS4](installing-mods.md) · [POFO](pofo.md) · [Movesets](movesets.md) · [Slots](placeholder-slots.md) · [FAQ](faq.md)
 
 ## What you need
 
 - A jailbroken PS4 on firmware **5.05 to 9.00** with **GoldHEN**
 - WWE 2K23 on update **1.16 or lower** (recommended, see [Home](../README.md#recommended-version))
 - A Windows PC on the **same network** as the PS4 (LAN cable or Wi-Fi)
-- The CAK tools (with the SDB editor) for [adding the superstar](adding-a-superstar.md)
+- **CakeTools** and the **SDB editor** (Meta), plus the **Character Placeholder mod**, for [adding the superstar](adding-a-superstar.md#tools)
 - One peek/poke tool:
   - [PS4 AIO 1.9.0](https://www.psxhax.com/threads/ps4-aio-v1-9-0-with-7-02-7-55-firmware-support-by-modded-warfare.10036/), or
   - [PS4ToolBox](https://www.psxhax.com/threads/playstation-4-tool-box-2-2-1-140-bo3-1-33-lua-decompiled-dump-by-deathrgh.13308/) by DeathRGH (used in the video)

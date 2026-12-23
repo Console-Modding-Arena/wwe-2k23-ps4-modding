@@ -1,11 +1,11 @@
 ---
 title: FAQ
-nav_order: 7
+nav_order: 8
 ---
 
 # FAQ and troubleshooting
 
-[Home](../README.md) · [Setup](setup.md) · [Add a superstar](adding-a-superstar.md) · [Install on PS4](installing-mods.md) · [POFO](pofo.md) · [Movesets](movesets.md) · **FAQ**
+[Home](../README.md) · [Setup](setup.md) · [Add a superstar](adding-a-superstar.md) · [Install on PS4](installing-mods.md) · [POFO](pofo.md) · [Movesets](movesets.md) · [Slots](placeholder-slots.md) · **FAQ**
 
 ## Which game update should I use?
 
@@ -35,9 +35,21 @@ Normal after a POFO poke. Save, restart the game, and the real name comes back.
 
 This can happen on modded slots. In **Creations**, first **copy** the entrance from another superstar, then edit it.
 
+## The game crashes when a match loads
+
+You probably picked an empty placeholder slot. Placeholder slots have no model until you install a mod in them. See [Slots](placeholder-slots.md).
+
+## My POFO file does nothing or breaks the slot
+
+POFO files made before update **1.12** use the old layout and are no longer valid. See [POFO](pofo.md#file-layout).
+
+## Which placeholder mod version do I need?
+
+v2.8 is for update 1.20. The v2.6 notes say it is compatible with 1.16. Match it to your update. See [Tools](adding-a-superstar.md#tools).
+
 ## The render doesn't show
 
-Renders must be **DDS**. See [Add the render](adding-a-superstar.md#3-add-the-render).
+Renders must be **DDS** and named `<slot>_Render.dds` in `UI/Render`. See [Add the render](adding-a-superstar.md#3-add-the-render).
 
 ## The game crashes after a poke
 

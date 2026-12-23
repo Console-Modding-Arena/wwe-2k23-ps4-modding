@@ -5,46 +5,65 @@ nav_order: 3
 
 # Add a superstar (CAK)
 
-[Home](../README.md) · [Setup](setup.md) · **Add a superstar** · [Install on PS4](installing-mods.md) · [POFO](pofo.md) · [Movesets](movesets.md) · [FAQ](faq.md)
+[Home](../README.md) · [Setup](setup.md) · **Add a superstar** · [Install on PS4](installing-mods.md) · [POFO](pofo.md) · [Movesets](movesets.md) · [Slots](placeholder-slots.md) · [FAQ](faq.md)
 
-This part is done on the PC. You put the superstar's files into the game's mod CAK, give them a slot, a render and a name, then **bake** the CAK. After that you [install the CAK on the PS4](installing-mods.md) and give the superstar their [POFO](pofo.md) and [moveset](movesets.md).
+This part is done on the PC. You build a mods folder with the placeholder mod plus your superstar, give them a slot, a render and a name, then **bake** it into `bakedfile56.cak`. After that you [install it on the PS4](installing-mods.md) and give the superstar their [POFO](pofo.md) and [moveset](movesets.md).
 
 Video: [00:24 to 05:12](https://www.youtube.com/watch?v=xrsLWV4TWwY&t=24s).
 
-## Use CAK 56 (index 56) for your mods
+## Why bakedfile56.cak (index 56)
 
-**Recommended:** bake all your mods (superstars, renders, strings) into **CAK 56 / index 56**. Keep everything in that one CAK, so there is one file to install and one file to swap back if something breaks.
+**Recommended:** bake all your mods into **`bakedfile56.cak`**, which sits at the **root** of the game folder.
 
-## 1. Install the placeholder mod
+- Index 56 only holds the **showcase videos**. Nothing else in the game needs it.
+- So you can bake it **blank**: only your mods folder goes in, without carrying over (and bloating it with) the original game files.
+- Every mod (superstars, renders, strings, belts) lives in that one file. One file to install, one file to swap back.
 
-1. Open your mod CAK (index 56).
-2. Copy the placeholder mod's files into it. The video uses placeholder **v2.2a**.
-3. Open the placeholders and pick a free slot for your superstar. **Any slot works.** The video uses slot **475**, which shows a placeholder name until you change it.
+While your CAK replaces it, the original showcase videos won't play. Keep a copy of the original `bakedfile56.cak` to go back.
+
+## Tools
+
+| Tool | Used for |
+|------|----------|
+| **CakeTools** ([Pro Wrestling Mods](https://prowrestlingmods.io/wiki/link/9)) | Viewing, extracting and **baking** 2K23 CAK files. Public release May 2023. The placeholder mod requires it. |
+| **SDB editor** from **Meta** | Renaming the placeholder names (strings). Older CakeTools builds shipped their own SDB editor; use the Meta one. |
+| [Character Placeholder mod](https://smacktalks.org/forums/topic/81195-character-placeholder-mod-for-wwe2k23-version-28-for-patch-update-120/) by BlindedByTheGrace | 80 unlocked unused slots, with placeholder names and renders already set up |
+
+**Placeholder mod version:** v2.8 is made for update **1.20**. Its v2.6 notes say v2.6 is compatible with **1.16**. Match the version to your update (see [Recommended version](../README.md#recommended-version)).
+
+## 1. Set up the mods folder with the placeholder mod
+
+1. Copy every folder inside the placeholder mod's `_mods` folder into **your own mods folder** (the one you will bake).
+2. Pick a free slot from the [slot list](placeholder-slots.md). **Any listed slot works.** The video uses **475** (placeholder name "PUNK").
+
+> Don't use an empty placeholder slot in a match: with no mod in it, the game crashes when the match loads.
 
 ## 2. Add the superstar
 
-1. Install the superstar pack into the CAK. The video uses the [CM Punk AEW pack](https://prowrestlingmods.io/file/92d6ef5376d855027da2b285fe77591b).
-2. The pack comes with its own ID (in the video, **727**). **Rename the first ID to your slot ID** (475).
-3. Inside it, rename the **default attire** so it starts with the slot ID (`475_...`).
-4. Delete the other attires. Alternate attires need another tool and are not covered here.
+Example: a CM Punk mod whose folder is `354_CM_Punk_2022`, going into slot 475. The video uses the [CM Punk AEW pack](https://prowrestlingmods.io/file/92d6ef5376d855027da2b285fe77591b), which came as ID 727.
+
+1. Put the mod's folder in your mods folder's `Characters` folder.
+2. Rename the **character folder** to `<slot>_Superstar`: `354_CM_Punk_2022` → `475_Superstar`.
+3. Rename the **attire folder** to `<slot>_Attire`: `354_Default_Attire` → `475_Attire`.
+4. Rename the **files** inside the attire folder to the new ID: `354_Attire.mdl` → `475_Attire.mdl`, `354_Attire.mtls` → `475_Attire.mtls`, and so on for every file.
+5. Delete any other attires. Alternate attires need another tool and are not covered here (some slots have attire placeholders, see [Slots](placeholder-slots.md#base-game-superstars-with-extra-attire-slots)).
 
 ## 3. Add the render
 
-1. Put the superstar's render in for the same slot (475).
-2. The render **must be DDS**. Other formats will not show.
-3. The render now shows on the character select screen.
+1. Put the render in `UI/Render` in your mods folder.
+2. Name it `<slot>_Render.dds`: `475_Render.dds`. The placeholder mod already has placeholder renders there; replace the one for your slot.
+3. It **must be DDS**.
 
 ## 4. Change the name (strings)
 
-The slot still shows the placeholder's name (in the video, slot 475 was named "Spark"). Change it with the **SDB editor** that comes with the CAK tools:
+The slot still shows its placeholder name (slot 475 shows "PUNK"):
 
-1. Get the game's SDB file. It is part of the base game or update files; extract it once and keep a copy.
-2. Open it in the SDB editor and go to the WWE 2K23 strings.
-3. Find your slot's name and change it (for example "Spark" to "CM Punk").
-4. Save.
+1. Open the game's SDB file in the **SDB editor**. It is part of the base game or update files; extract it once and keep a copy.
+2. Search for the placeholder name and change it (for example "PUNK" to "CM Punk").
+3. Save, and include the edited SDB in your mods folder.
 
 ## 5. Bake
 
-Bake the CAK. The baked CAK 56 is what you put on the PS4: see [Install on PS4](installing-mods.md).
+Bake your mods folder with CakeTools into **`bakedfile56.cak`**. That file is what goes on the PS4: see [Install on PS4](installing-mods.md).
 
 Next: [Install on PS4](installing-mods.md)

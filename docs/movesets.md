@@ -5,7 +5,7 @@ nav_order: 6
 
 # Movesets
 
-[Home](../README.md) · [Setup](setup.md) · [Add a superstar](adding-a-superstar.md) · [Install on PS4](installing-mods.md) · [POFO](pofo.md) · **Movesets** · [FAQ](faq.md)
+[Home](../README.md) · [Setup](setup.md) · [Add a superstar](adding-a-superstar.md) · [Install on PS4](installing-mods.md) · [POFO](pofo.md) · **Movesets** · [Slots](placeholder-slots.md) · [FAQ](faq.md)
 
 Every slot has a moveset at **two** addresses. Poke the moveset into **both**, or it will not stick.
 
@@ -33,7 +33,7 @@ Example, wrestler ID 481: `0x490B858` and `0x4CCC420`.
 
 **This is the recommended way**, especially with many superstars. You don't need the addresses for every slot. One known slot is enough. Video: [12:46](https://www.youtube.com/watch?v=xrsLWV4TWwY&t=766s).
 
-1. Pick a slot whose addresses you have, for example wrestler ID **479** (`0x4908C88` and `0x4CC9850`).
+1. Pick a slot whose addresses you have, for example wrestler ID **479** (`0x4908C88` and `0x4CC9850`). With the placeholder mod, 479 is the "DRIFTER MOJO RAWLEY" slot.
 2. Set bytes `00-01` of the moveset file to that slot's wrestler ID: `DF 01` for 479. Poke it into **both** addresses (see [Poking a moveset](#poking-a-moveset)).
 3. In game, open your superstar's **moveset**, choose **Copy from Superstar**, and pick whoever is in slot 479 (with the placeholder mod you can always reach them).
 4. Save changes to both, so they also show in Universe Mode.
