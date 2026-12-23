@@ -14,6 +14,10 @@ They share the same **mutex flag** (POFO bytes `04-05`). Give them different val
 
 Poke it into **both** moveset addresses and save in game. See [Movesets](03-movesets.md#make-it-stick).
 
+## I don't have the moveset address for my slot
+
+Poke the moveset into a slot you do have (for example wrestler ID 479), then copy it to your slot in game. See [the one-slot shortcut](03-movesets.md#shortcut-inject-into-one-slot-then-copy-it-anywhere).
+
 ## Changes are gone after restarting the game
 
 Memory pokes only last until the game closes. Save in game after poking.

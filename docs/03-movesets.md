@@ -22,7 +22,18 @@ address 2 = 0x4CC9850 + (wrestlerID - 479) * 0x15E8
 
 Example, wrestler ID 481: `0x490B858` and `0x4CCC420`.
 
-> This formula is worked out from the two published entries, not from a full address sheet. Before poking a new ID, peek the computed address and check that bytes `00-01` hold the wrestler ID you expect.
+> This formula is worked out from the two published entries, not from a full address sheet. Before poking a new ID, peek the computed address and check that bytes `00-01` hold the wrestler ID you expect. The safer option is the [one-slot shortcut](#shortcut-inject-into-one-slot-then-copy-it-anywhere) below.
+
+## Shortcut: inject into one slot, then copy it anywhere
+
+You don't need the addresses for every slot. One known slot is enough:
+
+1. Pick a slot whose addresses you have, for example wrestler ID **479** (`0x4908C88` and `0x4CC9850`).
+2. Set bytes `00-01` of the moveset file to that slot's wrestler ID (`479`), then poke it into **both** addresses (see [Poking a moveset](#poking-a-moveset)).
+3. In game, copy that moveset from slot 479 onto any superstar you want, then save.
+4. Repeat with the next moveset, using the same slot 479 addresses again.
+
+This way you only ever poke two addresses that are already known, so you never have to guess one.
 
 ## File layout
 
