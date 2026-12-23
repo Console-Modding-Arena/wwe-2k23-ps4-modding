@@ -4,7 +4,7 @@
 
 POFO is the wrestler info table: who sits in which roster slot, and who can share a match with whom.
 
-## Address (update 1.16)
+## Address (tested on update 1.16)
 
 | Address | Length |
 |---------|--------|

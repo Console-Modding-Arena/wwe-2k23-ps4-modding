@@ -2,9 +2,9 @@
 
 [Home](../README.md) · [Setup](01-setup.md) · [POFO](02-pofo.md) · [Movesets](03-movesets.md) · **FAQ**
 
-## My game is not on update 1.16
+## Which game update should I use?
 
-The addresses in this wiki were taken on **1.16**. Other updates move data around, so the same address can hold something else and a poke can crash the game or corrupt a slot. Update to 1.16, or find the new addresses yourself and share them (open an issue).
+**1.16 or lower** is recommended. The original PSXHax post does not name a version; the author tested the addresses by hand on 1.16. Updates newer than 1.16 are untested: they can move data around, so the same address may hold something else and a poke can crash the game or corrupt a slot. If you test another update, report the result (open an issue), working or not.
 
 ## Two of my superstars won't appear in the same match
 
@@ -22,7 +22,7 @@ Memory pokes only last until the game closes. Save in game after poking.
 
 Poke your backup back (or restart the game). Then check:
 
-- The game is on update 1.16
+- The game is on update 1.16 or lower
 - You waited for the main menu before attaching
 - You attached to `eboot.bin`
 - The length matches: `0x400000` for POFO, `0x15E8` for each moveset

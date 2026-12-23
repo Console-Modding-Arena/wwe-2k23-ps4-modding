@@ -4,7 +4,7 @@
 
 Every slot has a moveset at **two** addresses. Poke the moveset into **both**, or it will not stick.
 
-## Addresses (update 1.16)
+## Addresses (tested on update 1.16)
 
 | Wrestler ID | Moveset address 1 | Moveset address 2 | Length (each) |
 |-------------|-------------------|-------------------|---------------|

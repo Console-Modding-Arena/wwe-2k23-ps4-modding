@@ -5,7 +5,7 @@
 ## What you need
 
 - A jailbroken PS4 on firmware **5.05 to 9.00** with **GoldHEN**
-- WWE 2K23 on update **1.16** (see [Home](../README.md#known-working-version))
+- WWE 2K23 on update **1.16 or lower** (recommended, see [Home](../README.md#recommended-version))
 - A Windows PC on the same network as the PS4
 - One peek/poke tool:
   - [PS4 AIO 1.9.0](https://www.psxhax.com/threads/ps4-aio-v1-9-0-with-7-02-7-55-firmware-support-by-modded-warfare.10036/), or

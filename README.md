@@ -8,13 +8,13 @@ Video version: *WWE 2K23 PS4 MODDING | ADDING SUPERSTARS+POFO & MOVESET* on [You
 
 Part of [Console Modding Arena](https://github.com/Console-Modding-Arena). Questions and testing on [Discord](https://discord.gg/UhgCaxv9ZY).
 
-## Known working version
+## Recommended version
 
 | Game | Update | Firmware | Status |
 |------|--------|----------|--------|
-| WWE 2K23 (PS4) | **1.16** | 5.05 to 9.00 (GoldHEN) | Confirmed working by the author |
+| WWE 2K23 (PS4) | **1.16 or lower** | 5.05 to 9.00 (GoldHEN) | Recommended. Tested by the author on 1.16 |
 
-The addresses in this wiki were taken on update **1.16**. On any other update they may point to the wrong data. If yours is not 1.16, see the [FAQ](docs/04-faq.md#my-game-is-not-on-update-116).
+The original PSXHax post does not name a game version. I (Preston176) later tested the addresses by hand on update **1.16**, so **1.16 or lower** is the recommendation. Updates newer than 1.16 are untested and may move the data. See the [FAQ](docs/04-faq.md#which-game-update-should-i-use).
 
 ## Pages
 
