@@ -1,11 +1,11 @@
 ---
 title: FAQ
-nav_order: 5
+nav_order: 7
 ---
 
-# 4. FAQ and troubleshooting
+# FAQ and troubleshooting
 
-[Home](../README.md) · [Setup](01-setup.md) · [POFO](02-pofo.md) · [Movesets](03-movesets.md) · **FAQ**
+[Home](../README.md) · [Setup](setup.md) · [Add a superstar](adding-a-superstar.md) · [Install on PS4](installing-mods.md) · [POFO](pofo.md) · [Movesets](movesets.md) · **FAQ**
 
 ## Which game update should I use?
 
@@ -13,19 +13,31 @@ nav_order: 5
 
 ## Two of my superstars won't appear in the same match
 
-They share the same **mutex flag** (POFO bytes `04-05`). Give them different values. See [POFO file layout](02-pofo.md#file-layout).
+They share the same **mutex flag** (POFO bytes `04-05`). Give them different values. See [POFO file layout](pofo.md#file-layout).
 
 ## The moveset reverts or only works in some modes
 
-Poke it into **both** moveset addresses and save in game. See [Movesets](03-movesets.md#make-it-stick).
+Poke it into **both** moveset addresses and save in game. See [Movesets](movesets.md#make-it-stick).
 
 ## I don't have the moveset address for my slot
 
-Poke the moveset into a slot you do have (for example wrestler ID 479), then copy it to your slot in game. See [the one-slot shortcut](03-movesets.md#shortcut-inject-into-one-slot-then-copy-it-anywhere).
+Poke the moveset into a slot you do have (for example wrestler ID 479), then copy it to your slot in game. See [the one-slot shortcut](movesets.md#shortcut-inject-into-one-slot-then-copy-it-anywhere).
 
 ## Changes are gone after restarting the game
 
-Memory pokes only last until the game closes. Save in game after poking.
+Memory pokes only last until the game closes. Change something small (like crowd reaction) and save before you quit. See [Make it stick](movesets.md#make-it-stick).
+
+## The name changed to "Ejected"
+
+Normal after a POFO poke. Save, restart the game, and the real name comes back.
+
+## The game crashes when I edit the entrance
+
+This can happen on modded slots. In **Creations**, first **copy** the entrance from another superstar, then edit it.
+
+## The render doesn't show
+
+Renders must be **DDS**. See [Add the render](adding-a-superstar.md#3-add-the-render).
 
 ## The game crashes after a poke
 

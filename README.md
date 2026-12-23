@@ -6,7 +6,7 @@ permalink: /
 
 # WWE 2K23 PS4 Modding Wiki
 
-**Add superstars to WWE 2K23 on a jailbroken PS4 by poking POFO (wrestler info) and moveset data into game memory.**
+**Add superstars to WWE 2K23 on a jailbroken PS4: bake them into CAK 56, install it, then poke their POFO (wrestler info) and moveset into game memory.**
 
 This wiki is the maintained home of the tutorial I (Preston176) published on PSXHax:
 [WWE 2K23 PS4 POFO and MOVESET Tutorial by Preston176](https://www.psxhax.com/threads/wwe-2k23-ps4-pofo-and-moveset-tutorial-by-preston176.15777/) (June 6, 2023).
@@ -20,14 +20,16 @@ Part of [Console Modding Arena](https://github.com/Console-Modding-Arena). Quest
 |------|--------|----------|--------|
 | WWE 2K23 (PS4) | **1.16 or lower** | 5.05 to 9.00 (GoldHEN) | Recommended. Tested by the author on 1.16 |
 
-The original PSXHax post does not name a game version. I (Preston176) later tested the addresses by hand on update **1.16**, so **1.16 or lower** is the recommendation. Updates newer than 1.16 are untested and may move the data. See the [FAQ](docs/04-faq.md#which-game-update-should-i-use).
+The original PSXHax post does not name a game version. I (Preston176) later tested the addresses by hand on update **1.16**, so **1.16 or lower** is the recommendation. Updates newer than 1.16 are untested and may move the data. See the [FAQ](docs/faq.md#which-game-update-should-i-use).
 
 ## Pages
 
-1. [Setup](docs/01-setup.md): what you need, and how to attach to the game
-2. [POFO](docs/02-pofo.md): the wrestler info table, its address, and the file layout
-3. [Movesets](docs/03-movesets.md): per-slot moveset addresses and how to poke them
-4. [FAQ and troubleshooting](docs/04-faq.md)
+1. [Setup](docs/setup.md): what you need, and how to attach to the game
+2. [Add a superstar (CAK)](docs/adding-a-superstar.md): placeholder, slot, render, name, bake into CAK 56
+3. [Install on PS4](docs/installing-mods.md): file redirection (AFR) swap, or an update with the mod
+4. [POFO](docs/pofo.md): the wrestler info table, its address, and the file layout
+5. [Movesets](docs/movesets.md): per-slot addresses, and the one-slot shortcut
+6. [FAQ and troubleshooting](docs/faq.md)
 
 ## Quick reference
 
@@ -46,7 +48,9 @@ The original PSXHax post does not name a game version. I (Preston176) later test
 ## Credits
 
 - **Tony Blair** and **Lammergeyer**: addresses and lengths
-- **Mike PWM** and the **Preset Project**
+- **Mike PWM** and the **Preset Project**: POFO and moveset files
+- **DeathRGH**: PS4ToolBox
+- **SiSTR0** and **jocover**: GoldHEN AFR plugin
 - **Haruto** (Haruto#3944): 2K23 wrestler and slot ID list
 - **tekken57**: the [WWE 2K19 PS4 Mod Ports and Modding Tutorial](https://www.psxhax.com/threads/wwe-2k19-ps4-mod-ports-and-modding-tutorial-by-tekken57.8221/) this method follows
 - **PSXHax** for featuring the tutorial
