@@ -7,7 +7,9 @@ nav_order: 7
 
 [Home](../README.md) · [Setup](setup.md) · [Add a superstar](adding-a-superstar.md) · [Install on PS4](installing-mods.md) · [POFO](pofo.md) · [Movesets](movesets.md) · **Slots** · [FAQ](faq.md)
 
-The [Character Placeholder mod](https://smacktalks.org/forums/topic/81195-character-placeholder-mod-for-wwe2k23-version-28-for-patch-update-120/) by **BlindedByTheGrace** unlocks **80 unused slots**. Each one has a placeholder name you rename in the SDB editor. This table is copied from the mod's slot list (`Placeholder mod slots (2 pages).pdf`), for quick lookup.
+The [Character Placeholder mod](https://smacktalks.org/forums/topic/81195-character-placeholder-mod-for-wwe2k23-version-28-for-patch-update-120/) by **BlindedByTheGrace** unlocks **80 unused slots**. Each one has a placeholder name you rename in the SDB editor. This table is copied from the v2.8 slot list (`Placeholder mod slots (2 pages).pdf`), for quick lookup.
+
+**v2.2a** (the version used with this guide) has **slots 1 to 24** of this table, with the same IDs. Two placeholder names differ in v2.2a: 613 is "ZOMBIE SASHA BANKS" and 493 is "TONI STORM". Its slot list only gives the `charprofiletable.roster` bytes (for example `DB 01 EF 00 DB 01` for 475), not the POFO search bytes.
 
 - **Slot ID:** use it for the character folder, attire folder, file names and render (see [Add a superstar](adding-a-superstar.md)).
 - **POFO search bytes:** what to **Find** in Peek Poker to land on the slot's POFO entry (see [POFO](pofo.md#poking-a-pofo)). These are for the layout used since update 1.12.

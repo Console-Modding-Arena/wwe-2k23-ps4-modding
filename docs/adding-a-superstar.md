@@ -35,15 +35,15 @@ Match the mod to your game update. Both come from the same [Smacktalks thread](h
 
 | Version | Game update | Use it when |
 |---------|-------------|-------------|
-| **v2.6** | **1.16** | You follow this guide's recommendation (1.16 or lower). 80 character slots. |
-| **v2.8** | **1.20** | You are on 1.20. Adds the slots for content from updates 1.18 and 1.19. |
+| **v2.2a** | 1.16 or lower | **Recommended with this guide.** The version used in the video. 24 character slots. |
+| **v2.8** | **1.20** | You are on 1.20. 80 character slots, plus slots for content from updates 1.18 and 1.19. |
 
 On 1.16, avoid the slots v2.8 adds for later updates: the models are not in your game. These are the 1.18 MyFaction slots (547 Randy Orton, 548 Booker T, 549 Stunning Steve Austin, plus extra attires for 105, 358 and 612) and the 1.19 MyFaction slots (1058 Lily, 658 Scott Steiner, 651 Alexa Bliss Dark, 655 Bad Bunny 23, 964 attire 3).
 
 ## 1. Set up the mods folder with the placeholder mod
 
 1. Copy every folder inside the placeholder mod's `_mods` folder into **your own mods folder** (the one you will bake).
-2. Pick a free slot from the [slot list](placeholder-slots.md). **Any listed slot works.** The video uses **475** (placeholder name "PUNK").
+2. Pick a free slot from the [slot list](placeholder-slots.md). **Any listed slot works** (v2.2a has slots 1 to 24 of that list). The video uses **475** (placeholder name "PUNK").
 
 > Don't use an empty placeholder slot in a match: with no mod in it, the game crashes when the match loads.
 
